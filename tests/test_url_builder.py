@@ -9,7 +9,7 @@ class UrlBuildTest(CommonTestCase):
     """
     def test_address_url(self):
         url = self.client.address.url
-        correct_url = self.client.url + '/clean/address'
+        correct_url = self.client.url + '/clean/address/'
         self.assertEqual(url, correct_url)
 
     def test_request_no_key(self):

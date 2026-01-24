@@ -99,7 +99,7 @@ class AddressRequestTest(CommonTestCase):
         )
         adapter = requests_mock.Adapter()
         adapter.register_uri('POST',
-                             'mock://api/v2/clean/address',
+                             'mock://api/v2/clean/address/',
                              request_headers={'Authorization': 'Token key', 'X-Secret':'secret'},
                              text=ADDRESS_RESPONSE)
         self.client.session.mount('mock', adapter)
