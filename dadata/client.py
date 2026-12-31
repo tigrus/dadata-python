@@ -145,37 +145,37 @@ class Clean(ApiURL):
 Clean Entities
 """
 class Address(ApiURL):
-    url_postfix = '/address'
+    url_postfix = '/address/'
     limit = ADDRESS_LIMIT
 
 
 class Phone(ApiURL):
-    url_postfix = '/phone'
+    url_postfix = '/phone/'
     limit = PHONE_LIMIT
 
 
 class Passport(ApiURL):
-    url_postfix = '/passport'
+    url_postfix = '/passport/'
     limit = PASSPORT_LIMIT
 
 
 class FIO(ApiURL):
-    url_postfix = '/name'
+    url_postfix = '/name/'
     limit = FIO_LIMIT
 
 
 class EMail(ApiURL):
-    url_postfix = '/email'
+    url_postfix = '/email/'
     limit = EMAIL_LIMIT
 
 
 class Date(ApiURL):
-    url_postfix = '/birthdate'
+    url_postfix = '/birthdate/'
     limit = DATE_LIMIT
 
 
 class Auto(ApiURL):
-    url_postfix = '/vehicle'
+    url_postfix = '/vehicle/'
     limit = AUTO_LIMIT
 
 
@@ -200,27 +200,27 @@ class Suggestions(ApiURL):
 Suggestion Entities
 """
 class S_Address(SuggestionApiURL):
-    url_postfix = '/address'
+    url_postfix = '/address/'
     limit = ADDRESS_LIMIT
 
 
 class S_Party(SuggestionApiURL):
-    url_postfix = '/party'
+    url_postfix = '/party/'
     limit = SUGGESTIONS_LIMIT
 
 
 class S_Bank(SuggestionApiURL):
-    url_postfix = '/bank'
+    url_postfix = '/bank/'
     limit = SUGGESTIONS_LIMIT
 
 
 class S_FIO(SuggestionApiURL):
-    url_postfix = '/name'
+    url_postfix = '/name/'
     limit = FIO_LIMIT
 
 
 class S_EMail(SuggestionApiURL):
-    url_postfix = '/email'
+    url_postfix = '/email/'
     limit = EMAIL_LIMIT
 
 
